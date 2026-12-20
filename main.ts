@@ -19,3 +19,4 @@ const entry = "You said \"car ride.\" There were needles. I have updated my will
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", entry + "\n", "utf8");
+// Silence after a door closes still holds the shape of who just left.
